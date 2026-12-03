@@ -103,7 +103,7 @@ include 'includes/header.php';
                         href="book-now.php?service=Instant%20Maid"
                         class="service-book-btn">
 
-                        Download Now
+                        Book Instant Maid
 
                         <span>→</span>
 
@@ -854,7 +854,7 @@ include 'includes/header.php';
                         </summary>
 
                         <p>
-                            Click the Download Now button and complete
+                            Click the Book Instant Maid button and complete
                             your service booking details.
                         </p>
 
@@ -903,7 +903,7 @@ include 'includes/header.php';
                     href="book-now.php?service=Instant%20Maid"
                     class="service-cta-button">
 
-                    Download Now
+                    Book Instant Maid
 
                     <span>→</span>
 
